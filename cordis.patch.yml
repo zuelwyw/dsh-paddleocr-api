@@ -1,0 +1,7 @@
+- insert:
+    - id: paddleocr-api
+      name: '@local/dsh-paddleocr-api'
+      config:
+        maxWaitMs: 600000
+        maxMarkdownChars: 100000
+        maxImages: 50

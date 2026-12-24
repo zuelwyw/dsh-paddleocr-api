@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "PaddleOCR API",
+    "description": "Adds a paddleocr_parse tool that converts a PDF or image into Markdown through the PaddleOCR-VL AIStudio API, with no local OCR runtime.",
+    "detail": "docs/DETAIL.md"
+  }
+}

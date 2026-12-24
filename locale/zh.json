@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "PaddleOCR API",
+    "description": "提供 paddleocr_parse 工具，通过 PaddleOCR-VL AIStudio API 把 PDF 或图片解析为 Markdown，无需本地 OCR 运行时。",
+    "detail": "docs/DETAIL.md"
+  }
+}
