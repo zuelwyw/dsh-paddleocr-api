@@ -4,7 +4,7 @@ Native DSH tool for the PaddleOCR-VL AIStudio HTTP API.
 
 Install through Plugins → Add plugin with this directory, or `plugin_manager install_bundle`.
 
-Requires the credential `PADDLEOCR_AISTUDIO_ACCESS_TOKEN` to be configured in DSH.
+Requires at least one AIStudio token in DSH credentials: `PADDLEOCR_AISTUDIO_ACCESS_TOKEN` (or `_2`, `_3`, …). Named accounts can be added in `cordis.patch.yml` under `config.accounts`.
 
 ## License
 
